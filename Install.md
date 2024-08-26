@@ -6,17 +6,19 @@
 ```bash
     free -m
 ```
-## 软件依赖
-- **Docker** 20.10.14 版本以上
-- **Docker compose** 2.0.0 版本以上
-
 如果输出中 `swap` 值不为 0，说明已开启。如果没有开启，请自行搜索如何启用 `swap`。
-## 推荐操作系统
-- **CentOS**
-- **Ubuntu**
-- **Debian**
 
-*不推荐使用 Kali 系统，可能出现报错。*
+## 软件依赖
+- `Docker` 20.10.14 版本以上
+- `Docker compose` 2.0.0 版本以上
+
+
+## 推荐操作系统
+- `CentOS`
+- `Ubuntu`
+- `Debian`
+
+不推荐使用 `Kali`，可能出现报错。
 
 ## 报错解决
 *如果在安装过程中遇到报错，请先查看 [常见报错解决文档](https://github.com/testnet0/testnet/wiki/FAQ)。*
