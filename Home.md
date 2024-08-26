@@ -1,6 +1,6 @@
 ## 快速开始
 * [安装 TestNet](https://github.com/testnet0/testnet/wiki/Installation-Guide)
-* [使用 TestNet](https://github.com/testnet0/testnet/wiki/Installation-Guide)
+* [使用 TestNet](https://github.com/testnet0/testnet/wiki/User-Guide)
 ## 详细文档
 
 * [脚本安装](https://github.com/testnet0/testnet/wiki/install-script)
