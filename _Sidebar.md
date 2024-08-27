@@ -11,7 +11,7 @@
   * [录入资产](Quick-Guide#录入资产)
   * [执行脚本](Quick-Guide#执行脚本)
 
-* [📚 功能使用指南](Use-Guide)
+* [📚 进阶使用](Use-Guide)
 
 ## ❓ 问题与帮助
 * [❗ 常见问题](FAQ)
