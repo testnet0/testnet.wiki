@@ -1,26 +1,27 @@
-# 📚 TestNet 教程与文档导航
+## 📥 安装与使用
+* [🔧 安装指南](Install)
+  * [推荐配置](Install#推荐配置)
+  * [软件依赖](Install#软件依赖)
+  * [Linux/Mac安装](Install#Linux或Mac系统一键安装)
+  * [Windows安装](Install#Windows系统或手动安装)
+  * [访问控制台](Install#访问控制台)
+* [🚀 快速入门](Quick-Guide)
+  * [创建项目](Quick-Guide#创建项目)
+  * [安装工具](Quick-Guide#安装工具)
+  * [录入资产](Quick-Guide#录入资产)
+  * [执行脚本](Quick-Guide#执行脚本)
 
-## 📦 资产管理教程
-了解如何有效管理您的资产，包括导入导出、搜索、批量删除、黑名单、资产标签等。
+## 📚 进阶使用
+* [🔍 资产管理](Asset-Management-Guide)
+* [⚙️ 脚本使用及配置](Script-Usage-Guide)
+* [🌐 空间引擎使用](Search-Engine-Usage-Guide)
+* [🤖 AI助手使用](AI-Guide)
+* [🔄 分布式部署](Distributed-Deployment-Guide)
+* [📡 API接口文档](API-Documentation)
 
-➡️ [资产管理教程](Asset-Management-Guide)
+## ❓ 问题与帮助
+* [❗ 常见问题](FAQ)
+* [🐞 提交问题](https://github.com/testnet0/testnet/issues/new)
 
-## 🛠️ 脚本使用教程
-学习如何使用各种内置和自定义脚本来扫描、探测和分析资产。
-
-➡️ [脚本使用教程](Script-Usage-Guide)
-
-## ⚙️ 脚本配置教程
-了解如何配置脚本参数、配置并发数量、添加自定义脚本以及调整脚本行为以满足您的需求。
-
-➡️ [脚本配置教程](Script-Configuration-Guide)
-
-## 🌐 空间引擎使用教程
-掌握如何使用FoFa、Hunter等空间搜索引擎进行搜索、批量导入资产。
-
-➡️ [空间引擎使用教程](Search-Engine-Usage-Guide)
-
-## 🔗 API接口文档
-获取TestNet API的详细文档，学习如何通过API与系统交互以实现对接第三方系统以及实现自动化资产管理和扫描任务。
-
-➡️ [API接口文档](API-Documentation)
+## 📅 更新记录
+* [📜 变更日志](changelog)
