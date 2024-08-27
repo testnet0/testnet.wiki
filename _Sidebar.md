@@ -6,6 +6,11 @@
   * [Windows 安装](Install#Windows系统或手动安装)
   * [访问控制台](Install#访问控制台)
 * [🚀 快速入门](Quick-Guide)
+  * [创建项目](Quick-Guide#创建项目)
+  * [安装工具](Quick-Guide#安装工具)
+  * [录入资产](Quick-Guide#录入资产)
+  * [执行工具](Quick-Guide#执行工具)
+
 * [📚 功能使用指南](Use-Guide)
 
 ## ❓ 问题与帮助
