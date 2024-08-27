@@ -3,13 +3,15 @@
 ## 一、安装过程报错
 
 ### 1. 安装工具或者 git clone 报错
+![image](https://github.com/user-attachments/assets/8526cd01-e5a4-45b0-8c4f-438476d14c5a)
 
 出现这种情况是因为 GitHub 无法访问，需要自行替换 GitHub 链接。可以使用以下加速地址：
 
 - [https://gh-proxy.com/](https://gh-proxy.com/)
 - [https://mirror.ghproxy.com/](https://mirror.ghproxy.com/)
 
-例如，如果一个工具安装失败，可以替换其中的 GitHub 链接。
+例如，这个工具安装失败，可以替换`节点管理-节点工具`中的 GitHub 链接。
+![image](https://github.com/user-attachments/assets/cb6a74c6-9542-49bb-8a95-afa71c3e4c51)
 
 同理，在国外机器上运行 `pip` 时，可能需要去掉：
 ```bash
