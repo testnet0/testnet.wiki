@@ -42,7 +42,7 @@
 ```bash
 git clone https://github.com/testnet0/testnet.git && cd testnet
 ```
-2. 创建 .env 文件
+### 2. 创建配置文件
 创建 .env 文件，并替换以下内容为您的 Redis 和 MySQL 密码：
 ```bash
 IMAGE_PREFIX=registry.cn-hangzhou.aliyuncs.com/testnet0
