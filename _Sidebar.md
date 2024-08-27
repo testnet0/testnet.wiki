@@ -2,6 +2,9 @@
 * [🔧 安装指南](Install)
   * [推荐配置](Install#推荐配置)
   * [软件依赖](Install#软件依赖)
+  * [Linux或Mac安装](Install#Linux或Mac)
+  * [Windows 安装](Install#Windows安装)
+  * [访问控制台](Install#Dashboard)
 * [🚀 快速入门](Quick-Guide)
 * [📚 功能使用指南](Use-Guide)
 
