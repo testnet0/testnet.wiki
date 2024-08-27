@@ -15,7 +15,6 @@
 
 ## ❓ 问题与帮助
 * [❗ 常见问题](FAQ)
-* [⚠️ 常见报错解决](Error-Solutions)
 * [🐞 提交问题](https://github.com/testnet0/testnet/issues/new)
 
 ## 📅 更新记录
