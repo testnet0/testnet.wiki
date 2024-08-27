@@ -1,0 +1,56 @@
+# 服务端安装和分布式部署指南
+
+## 1. 放通端口
+
+在云服务器环境中，服务端安装完成后，请确保放通以下端口：
+
+- 33306
+- 36379
+
+## 2. 安装服务端
+
+### 下载项目
+
+首先，克隆项目仓库并进入项目目录：
+
+```
+git clone https://github.com/testnet0/testnet.git
+cd testnet
+```
+
+### 复制配置文件
+
+将服务端的 `.env` 文件复制到 `testnet` 目录中：
+![image](https://github.com/user-attachments/assets/4cc5ab67-b111-42bb-a0ad-aa69d0befe5a)
+
+
+### 修改配置文件
+
+在 `.env` 文件中添加以下两行：
+
+```
+IP=你的服务器公网IP
+CLIENT_NAME=客户端名称
+```
+
+![image](https://github.com/user-attachments/assets/6f883b44-a0d2-462e-8a53-863e5c1bdab7)
+
+## 3. 启动客户端
+
+运行以下命令启动客户端：
+
+```
+bash build.sh
+```
+在运行过程中，选择单独安装客户端。
+
+如果你是Windows系统，直接运行：
+```
+docker compose -f docker-compose-client.yml up -d 
+```
+
+启动后，您可以在工作流管理的“节点列表”中查看节点的在线状态：
+
+![image](https://github.com/user-attachments/assets/6a50d8c7-8a3f-4bc3-91d6-80a0bc1f693b)
+
+**下一步需要在节点管理-节点工具中为新的节点的安装工具。**
