@@ -2,7 +2,7 @@
 
 ## 一、安装过程报错
 
-### 1. 安装工具或者 git clone 报错
+### 安装工具或者 git clone 报错
 ![image](https://github.com/user-attachments/assets/8526cd01-e5a4-45b0-8c4f-438476d14c5a)
 
 出现这种情况是因为 GitHub 无法访问，需要自行替换 GitHub 链接。可以使用以下加速地址：
@@ -17,7 +17,7 @@
 ```bash
 -i https://mirrors.aliyun.com/pypi/simple/
 ```
-### 2.Kali 等系统启动报错
+### Kali 等系统启动报错
 ![image](https://github.com/user-attachments/assets/27273e51-44a9-4efe-9e22-5602de510bf2)
 
 在 /etc/systemd/system/ 或者 /usr/lib/systemd/system/ 目录中找到 docker.service 文件，并在 ExecStart=/usr/bin/dockerd 后面添加以下参数：
@@ -29,7 +29,7 @@
 systemctl daemon-reload
 systemctl restart docker
 ```
-### 3.安装过程提示：ERROR: Invalid interpolation format for "testnet" option
+### 安装过程提示：ERROR: Invalid interpolation format for "testnet" option
 ```
 /usr/bin/docker-compose:6: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
 from pkg_resources import load_entry_point
@@ -37,7 +37,7 @@ ERROR: Invalid interpolation format for "testnet" option in service "networks": 
 ```
 这个报错是因为您的 Docker 版本过低，可以通过升级到 Docker 20.10.14 版本以上解决。
 
-### 4.安装过程提示：Temporary failure resolving 'mirrors.aliyun.com'
+### 安装过程提示：Temporary failure resolving 'mirrors.aliyun.com'
 执行命令：
 ```
 cd /etc/docker
@@ -53,7 +53,7 @@ touch daemon.json
 ```
 systemctl restart docker
 ```
-### 5.安装过程提示：提示 [TestNet] Docker 服务工作异常
+### 安装过程提示：提示 [TestNet] Docker 服务工作异常
 这种情况可能是 Docker 环境问题，建议手动安装 Docker以及Docker compose。
 ## 二、运行脚本报错
 ### 运行脚本报错的排查思路：
@@ -66,6 +66,11 @@ systemctl restart docker
 ```
 docker exec -it testnet-client /bin/bash
 ```
+### testnet-mysql和testnet-es启动失败：
+![468bb886cf3fe968317530553fde868](https://github.com/user-attachments/assets/9ed5ba2e-9302-4df1-9219-45dff2eb21f5)
+
+因为Centos开启了selinux，关闭selinux即可
+出现这种
 #### 四、在容器中执行复制的命令
 #### 五、观察报错，比如如下说明依赖没有正确安装，需要手动安装：
 ![image](https://github.com/user-attachments/assets/8777e5f2-165d-4c57-9655-ee3cb585fb2d)
