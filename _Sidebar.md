@@ -4,8 +4,8 @@
 ## 📚 进阶使用
 * [🔍 资产管理](Asset-Management-Guide)
 * [⚙️ 脚本使用及配置](Script-Usage-Guide)
-* [🌐 空间引擎使用](Search-Engine-Usage-Guide)
-* [🤖 AI助手使用](AI-Guide)
+* [🌐 空间引擎](Search-Engine-Usage-Guide)
+* [🤖 AI助手](AI-Guide)
 * [🔄 分布式部署](Distributed-Deployment-Guide)
 * [📡 API接口文档](API-Documentation)
 
