@@ -1,17 +1,17 @@
 ## 📥 安装与使用
-* [🔧 安装指南](Install)
-* [🚀 快速入门](Quick-Guide)
+* [🔧 安装指南](安装指南)
+* [🚀 快速入门](快速入门)
 ## 📚 进阶使用
-* [🔍 资产管理](Asset-Management-Guide)
-* [⚙️ 脚本使用及配置](Script-Usage-Guide)
-* [🌐 空间引擎](Search-Engine-Usage-Guide)
-* [🤖 AI助手](AI-Guide)
-* [🔄 分布式部署](Distributed-Deployment-Guide)
-* [📡 API接口文档](API-Documentation)
+* [🔍 资产管理](资产管理)
+* [⚙️ 脚本使用及配置](脚本使用及配置)
+* [🌐 空间引擎](空间引擎使用教程)
+* [🤖 AI助手](AI助手使用文档)
+* [🔄 分布式部署](多节点分布式部署教程)
+* [📡 API接口文档](API接口文档)
 
 ## ❓ 问题与帮助
 * [❗ 常见问题](FAQ)
 * [🐞 提交问题](https://github.com/testnet0/testnet/issues/new)
 
 ## 📅 更新记录
-* [📜 变更日志](changelog)
+* [📜 更新日志](更新日志)
