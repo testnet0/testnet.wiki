@@ -12,7 +12,7 @@ TestNet资产管理系统致力于为用户提供全面、高效的互联网资�
 - **🐞 [提交问题](https://github.com/testnet0/testnet/issues/new)**: 如果遇到未解决的问题，请在这里提交。
 
 ## 📅 更新记录
-- **📜 [变更日志](https://github.com/testnet0/testnet/wiki/changelog)**: 查看最新的系统更新与变更。
+- **📜 [变更日志](https://github.com/testnet0/testnet/wiki/更新日志)**: 查看最新的系统更新与变更。
 
 ## 🛠 贡献与支持
 欢迎对TestNet资产管理系统做出贡献！如果你有任何建议或发现了问题，请随时与我们联系。
