@@ -10,7 +10,7 @@ GPT_HOST=https://api.openai.com
 
 然后重启服务端：
 ```
-docker compose up -d testnet-server
+docker compose up --force-recreate -d testnet-server
 ```
 - 如果你的服务器在国外，那么`GPT_HOST`可以直接使用 `https://api.openai.com`
 
