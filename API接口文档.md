@@ -4,7 +4,7 @@ Token获取和修改方式：`.env`文件 `TESTNET_API_TOKEN`配置
 
 修改完成之后需要重启服务端:
 ```
-docker compose up -d testnet-server
+docker compose up --force-recreate -d testnet-server
 ```
 ## 1. 获取资产
 
