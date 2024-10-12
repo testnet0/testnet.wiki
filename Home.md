@@ -5,7 +5,7 @@ TestNet资产管理系统致力于为用户提供全面、高效的互联网资�
 ## 📥 快速导航
 * [🔧 安装指南](https://github.com/testnet0/testnet/wiki/安装指南)
 * [🚀 快速入门](https://github.com/testnet0/testnet/wiki/快速入门)
-* [📚 功能使用指南](https://github.com/testnet0/testnet/wiki/功能使用指南)
+* [📚 进阶使用](https://github.com/testnet0/testnet/wiki/进阶使用)
 
 ## ❓ 常见问题与支持
 - **❗ [常见问题](https://github.com/testnet0/testnet/wiki/FAQ)**: 查看使用过程中可能遇到的问题及解决方法。
