@@ -1,22 +1,18 @@
 # 欢迎来到TestNet资产管理系统 Wiki
 
-TestNet资产管理系统致力于为用户提供全面、高效的互联网资产管理与监控服务。无论是企业安全团队还是渗透测试人员，都能通过该系统进行深入的资产侦察和分析。
-
-## 📥 快速导航
+##  快速导航
 * [🔧 安装指南](安装指南)
 * [🚀 快速入门](快速入门)
 * [📚 进阶使用](进阶使用)
 
-## ❓ 常见问题与支持
-- **❗  [常见问题](https://github.com/testnet0/testnet/wiki/FAQ)**
-- **🐞 [提交问题](https://github.com/testnet0/testnet/issues/new)**: 如果遇到未解决的问题，请在这里提交。
+##  常见问题与支持
+* ❓  [常见问题](FAQ)
+* 🐞 [提交问题](https://github.com/testnet0/testnet/issues/new)
 
-## 📅 更新记录
-- **📜 [变更日志](https://github.com/testnet0/testnet/wiki/更新日志)**
+##  更新记录
+* 📅 [变更日志](https://github.com/testnet0/testnet/wiki/更新日志)
 
 ## 🛠 贡献与支持
-欢迎对TestNet资产管理系统做出贡献！如果你有任何建议或发现了问题，请随时与我们联系。
+欢迎对TestNet资产管理系统做出贡献！
+如果你有任何建议或发现问题，请随时与我们联系。
 
-- **项目地址**: [TestNet](https://github.com/testnet0/testnet)
-- **后端及客户端源码**: [TestNet-java](https://github.com/testnet0/testnet-java)
-- **前端源码**: [TestNet-vue3](https://github.com/testnet0/testnet-vue3)
