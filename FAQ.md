@@ -4,10 +4,12 @@
 
 <details>
 <summary>安装过程提示：提示 [TestNet] Docker 服务工作异常</summary>
+
 这种情况可能是 Docker 环境问题，建议手动安装 Docker以及Docker compose。
 </details>
 <details>
 <summary>安装工具或者 git clone 报错</summary>
+
 ![image](https://github.com/user-attachments/assets/8526cd01-e5a4-45b0-8c4f-438476d14c5a)
 
 出现这种情况是因为 GitHub 无法访问，需要自行替换 GitHub 链接。可以使用以下加速地址：
@@ -40,6 +42,7 @@ systemctl restart docker
 </details>
 <details>
 <summary>安装过程提示：ERROR: Invalid interpolation format for "testnet" option</summary>
+
 ```
 /usr/bin/docker-compose:6: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
 from pkg_resources import load_entry_point
@@ -57,6 +60,7 @@ ERROR: Invalid interpolation format for "testnet" option in service "networks": 
 </details>
 <details>
 <summary>安装过程提示：Temporary failure resolving 'mirrors.aliyun.com'</summary>
+
 执行命令：
 ```
 cd /etc/docker
@@ -85,6 +89,7 @@ systemctl restart docker
 ## 二、运行脚本报错
 <details>
 <summary>运行脚本报错的排查思路</summary>
+
 首先找到工作流管理-任务列表
 
 #### 一、点击展开，查看日志
